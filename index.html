@@ -81,6 +81,8 @@ body::before{content:"";position:fixed;inset:0;z-index:-1;background:radial-grad
 .pcard.hide{display:none}
 .stat:hover{border-color:var(--accent)}
 .btn.primary{box-shadow:0 8px 24px color-mix(in srgb,var(--accent) 40%,transparent)}
+.avail{display:inline-flex;align-items:center;gap:8px;margin-top:20px;padding:6px 14px;border-radius:999px;border:1px solid var(--border);background:var(--card);font-size:.9rem;font-weight:600}
+.avail::before{content:"";width:8px;height:8px;border-radius:50%;background:#22c55e}
 </style>
 </head>
 <body>
@@ -100,10 +102,12 @@ body::before{content:"";position:fixed;inset:0;z-index:-1;background:radial-grad
   <small>HELLO, I'M</small>
   <h1><span class="grad">Bharathi Priya K</span><br>Full Stack &amp; Mobile Developer</h1>
   <p>I build web and mobile apps with React, Angular, Node.js, FastAPI, Flutter and Kotlin — from REST APIs and payments to AI-powered features.</p>
+  <div class="avail">Available to join immediately</div>
   <div class="btns">
     <a class="btn primary" href="#contact">Get in touch</a>
     <a class="btn" href="#projects">View work</a>
     <!-- Put your resume PDF next to this file and keep this link -->
+  
   </div>
 </div>
 <div class="hero-card"><div class="dots"><i></i><i></i><i></i></div>
@@ -136,13 +140,14 @@ body::before{content:"";position:fixed;inset:0;z-index:-1;background:radial-grad
   <div class="timeline">
     <div class="job">
       <h3>Associate Software Engineer (Full Stack &amp; Mobile) — Dieselship Private Limited</h3>
-      <div class="meta">Sep 2025 – Present</div>
+      <div class="meta">Sep 2025 – Nov 2026</div>
       <ul>
         <li>Built an AI-powered exam preparation platform with Angular and Python FastAPI, delivering personalized study-plan guidance.</li>
         <li>Implemented JWT authentication and secured REST endpoints across the FastAPI backend.</li>
         <li>Developed DSGuide, an Android exam-prep app in Kotlin with screen-mirroring and screen-capture restriction.</li>
         <li>Built reusable Angular Material components and API integrations for VesselVault, a vessel tracking platform.</li>
-        <li>Delivered EngineX and MiddaySync modules (HTML, JavaScript, Golang, SQLite) with offline-first functionality.</li>
+        <li>Developed features for MiddaySync, a ship and vessel management application, using React.js, Node.js and SQLite with offline data access.</li>
+        <li>Delivered EngineX modules (HTML, JavaScript, Golang, SQLite) with offline-first functionality.</li>
       </ul>
     </div>
     <div class="job">
@@ -171,23 +176,24 @@ body::before{content:"";position:fixed;inset:0;z-index:-1;background:radial-grad
   <h2>Projects</h2>
   <div class="filters"><button class="on" data-f="all">All</button><button data-f="web">Web</button><button data-f="mobile">Mobile</button></div>
   <div class="projects">
+    <div class="card pcard" data-cat="web"><div class="body"><span class="type">WEB APP · LIVE</span><h3>MiddaySync</h3><ul><li>Ship and vessel management application covering last arrival details, crew count and tank information.</li><li>Tracks liquid usage and remaining quantity on board.</li><li>Worked as Full Stack Developer on application features and database operations, with SQLite for local storage and offline access.</li></ul><div class="tags"><span class="tag">React.js</span><span class="tag">Node.js</span><span class="tag">SQLite</span><span class="tag">Offline Access</span></div><div class="links"><a href="https://middaysync.com/dcl-ecr/" target="_blank" rel="noopener">Visit live site →</a></div></div></div>
     <div class="card pcard" data-cat="web"><div class="body"><span class="type">WEB APP · LIVE</span><h3>Guvrix Member Portal</h3><ul><li>Exam-preparation web application built with React.</li><li>Member-facing experience for students preparing for exams.</li></ul><div class="tags"><span class="tag">React.js</span><span class="tag">REST APIs</span><span class="tag">Responsive UI</span></div><div class="links"><a href="https://member.guvrix.com/" target="_blank" rel="noopener">Visit live site →</a></div></div></div>
     <div class="card pcard" data-cat="mobile"><div class="body"><span class="type">MOBILE APP · FLUTTER</span><h3>Gizgil Speedcam Pro</h3><ul><li>Real-time location tracking and access to vehicle speed.</li><li>Push-notification speed warnings based on the driver's location.</li><li>In-app purchase and Google Ads integration for monetization.</li></ul><div class="tags"><span class="tag">Flutter</span><span class="tag">Geolocation</span><span class="tag">Push Notifications</span><span class="tag">In-App Purchase</span><span class="tag">Google Ads</span></div><div class="links"><a href="https://play.google.com/store/apps/details?id=com.gizgiltrafficpro.app&amp;hl=en_IN" target="_blank" rel="noopener">View on Google Play →</a></div></div></div>
     <div class="card pcard" data-cat="mobile"><div class="body"><span class="type">MOBILE APP · IONIC</span><h3>DynamicCoupons</h3><ul><li>Displays company products and dynamic content to users.</li><li>Google AdMob integrated for ad revenue.</li></ul><div class="tags"><span class="tag">Ionic</span><span class="tag">AdMob</span><span class="tag">REST APIs</span></div><div class="links"><a href="https://play.google.com/store/apps/details?id=com.dynamic.dynamiccoupons" target="_blank" rel="noopener">View on Google Play →</a></div></div></div>
     <div class="card pcard" data-cat="web"><div class="body"><span class="type">WEB APP · AI</span><h3>Exam Intelligence</h3><ul><li>AI-powered platform with personalized smart study plans.</li><li>JWT-secured FastAPI backend with Angular front end.</li></ul><div class="tags"><span class="tag">Angular</span><span class="tag">FastAPI</span><span class="tag">JWT</span><span class="tag">AI</span></div><div class="links"><a href="https://acadintel.dieselship.com/" target="_blank" rel="noopener">Visit live site →</a></div></div></div>
     <div class="card pcard" data-cat="mobile"><div class="body"><span class="type">MOBILE APP · KOTLIN</span><h3>DSGuide</h3><ul><li>Android exam-prep app with screen-mirroring.</li><li>Screen-capture restriction for content protection.</li></ul><div class="tags"><span class="tag">Kotlin</span><span class="tag">Android</span></div><div class="links"><a href="https://play.google.com/store/apps/details?id=com.dieselship.books" target="_blank" rel="noopener">View on Google Play →</a></div></div></div>
     <div class="card pcard" data-cat="web"><div class="body"><span class="type">WEB PLATFORM</span><h3>VesselVault</h3><ul><li>Vessel tracking and management for internal ops teams.</li><li>Reusable Angular Material components and API integrations.</li></ul><div class="tags"><span class="tag">Angular Material</span><span class="tag">REST APIs</span></div></div></div>
-    <div class="card pcard" data-cat="web"><div class="body"><span class="type">OFFLINE-FIRST</span><h3>EngineX &amp; MiddaySync</h3><ul><li>Offline-first modules with local data handling.</li><li>Resolved production bugs.</li></ul><div class="tags"><span class="tag">Golang</span><span class="tag">SQLite</span><span class="tag">JavaScript</span></div></div></div>
+    <div class="card pcard" data-cat="web"><div class="body"><span class="type">OFFLINE-FIRST</span><h3>EngineX</h3><ul><li>Offline-first modules with local data handling.</li><li>Resolved production bugs.</li></ul><div class="tags"><span class="tag">Golang</span><span class="tag">SQLite</span><span class="tag">JavaScript</span></div></div></div>
     
   </div>
 </section>
 
 <section id="contact" class="contact reveal">
   <h2 style="display:inline-block">Let's work together</h2>
-  <p>Open to remote full stack and mobile developer opportunities.</p>
+  <p>Immediate joiner, open to remote full stack and mobile developer opportunities.</p>
   <div class="btns">
     <a class="btn primary" href="mailto:bharathipriya912@gmail.com">Email me</a>
-    <a class="btn" href="https://linkedin.com/in/bharathi-priya-1416492a9" target="_blank" rel="noopener">LinkedIn</a>
+    <a class="btn" href="https://linkedin.com/in/bharathi-priya1416492a9" target="_blank" rel="noopener">LinkedIn</a>
     <a class="btn" href="tel:+917598745100">+91 75987 45100</a>
   </div>
 </section>
